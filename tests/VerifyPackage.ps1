@@ -1,9 +1,11 @@
 param(
-    [string]$GameDir = 'D:\SteamLibrary\steamapps\common\Super Fantasy Kingdom',
-    [string]$ProfileDir = "$env:APPDATA\Thunderstore Mod Manager\DataFolder\SuperFantasyKingdom\profiles\Test - Mods",
+    [string]$GameDir = $env:GameDir,
+    [string]$ProfileDir = $env:ProfileDir,
     [string]$ZipPath
 )
 $ErrorActionPreference = 'Stop'
+if (!$GameDir) { throw 'Set GameDir or pass -GameDir to select the Super Fantasy Kingdom installation.' }
+if (!$ProfileDir) { throw 'Set ProfileDir or pass -ProfileDir to select the BepInEx profile root.' }
 $root = Split-Path $PSScriptRoot
 $core = Join-Path $ProfileDir 'BepInEx/core'
 $managed = Join-Path $GameDir 'Super Fantasy Kingdom_Data/Managed'

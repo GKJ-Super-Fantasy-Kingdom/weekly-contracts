@@ -2,6 +2,16 @@
 
 Choose an optional delivery at dawn and finish it before the weekly boss night. Supply jobs pay coins, while **Bread for the Watch** lets you deliver six bread for a choice of three run relics.
 
+## Installation
+
+Get the released mod from [Thunderstore](https://thunderstore.io/c/super-fantasy-kingdom/p/GKJ/WeeklyContracts/).
+
+1. Select **Install with Mod Manager** on this page and choose your Super Fantasy Kingdom profile.
+2. Enable **WeeklyContracts** and its two listed dependencies, [BepInExPack 5.4.2305](https://thunderstore.io/c/super-fantasy-kingdom/p/BepInEx/BepInExPack/) and [HideManagerGameObject_Config 5.4.2304](https://thunderstore.io/c/super-fantasy-kingdom/p/BepInEx/HideManagerGameObject_Config/).
+3. Launch the game modded. At dawn, look for the contract board.
+
+[Support GKJ Games on Ko-fi](https://ko-fi.com/gkj_games)
+
 ## Features
 
 - Compare cost, reward, difficulty and deadline on each card. Its stock line shows whether you can deliver now or how much more you need. Up to two coin-paying jobs rotate through supplies your kingdom can already spend.
@@ -16,30 +26,6 @@ Choose an optional delivery at dawn and finish it before the weekly boss night. 
 3. Gather the requested amount before nightfall on the listed day (7, 14, 21 or 28). Open the calendar, select **Contract** beneath the day grid, then select **Deliver**. Review the before-and-after stock amounts and select **Confirm** to pay. The delivery action appears once the stock is spendable and, for bread, three eligible relics are available.
 4. Select **Collect Reward** for your coins or relic cards. For bread, compare the relic cards side by side. Click a card or move focus with the arrow keys or D-pad, confirm the card, then select **Collect**. The gold underline marks the focused relic. **Back** from confirmation restores that card. **Later** keeps the reward available through the calendar.
 
-## Screenshots
-
-![Human Weekly Contracts selection at 1× with illustrated cards, costs, and rewards.](https://raw.githubusercontent.com/GKJ-Super-Fantasy-Kingdom/weekly-contracts/372f0aa4c64d00f72d3d1e3aebcae762aa32f169/docs/screenshots/current/human-contracts-1x.png)
-
-**Human, 1× UI scale.** Compare the delivery cost, deadline, reward and available stock on each offer.
-
-![Undead Weekly Contracts selection at 1.5× with the Candy delivery offer.](https://raw.githubusercontent.com/GKJ-Super-Fantasy-Kingdom/weekly-contracts/372f0aa4c64d00f72d3d1e3aebcae762aa32f169/docs/screenshots/current/undead-contracts-1p5x.png)
-
-**Undead, 1.5× UI scale.** Bread for the Watch uses Candy in an Undead kingdom.
-
-### Contract Cards
-
-The Human and Undead cards show each kingdom’s delivery material. Stock and deadlines reflect the run shown.
-
-| Contract | Human | Undead |
-| --- | --- | --- |
-| Bread for the Watch | ![Human Bread for the Watch card](https://raw.githubusercontent.com/GKJ-Super-Fantasy-Kingdom/weekly-contracts/372f0aa4c64d00f72d3d1e3aebcae762aa32f169/docs/screenshots/cards/human-00-bread.png) | ![Undead Bread for the Watch card](https://raw.githubusercontent.com/GKJ-Super-Fantasy-Kingdom/weekly-contracts/372f0aa4c64d00f72d3d1e3aebcae762aa32f169/docs/screenshots/cards/undead-00-bread.png) |
-| Firewood for Camp | ![Human Firewood for Camp card](https://raw.githubusercontent.com/GKJ-Super-Fantasy-Kingdom/weekly-contracts/372f0aa4c64d00f72d3d1e3aebcae762aa32f169/docs/screenshots/cards/human-01-timber.png) | ![Undead Firewood for Camp card](https://raw.githubusercontent.com/GKJ-Super-Fantasy-Kingdom/weekly-contracts/372f0aa4c64d00f72d3d1e3aebcae762aa32f169/docs/screenshots/cards/undead-01-timber.png) |
-| Mend the Wall | ![Human Mend the Wall card](https://raw.githubusercontent.com/GKJ-Super-Fantasy-Kingdom/weekly-contracts/372f0aa4c64d00f72d3d1e3aebcae762aa32f169/docs/screenshots/cards/human-02-stone.png) | ![Undead Mend the Wall card](https://raw.githubusercontent.com/GKJ-Super-Fantasy-Kingdom/weekly-contracts/372f0aa4c64d00f72d3d1e3aebcae762aa32f169/docs/screenshots/cards/undead-02-stone.png) |
-| Repair the Bridge | ![Human Repair the Bridge card](https://raw.githubusercontent.com/GKJ-Super-Fantasy-Kingdom/weekly-contracts/372f0aa4c64d00f72d3d1e3aebcae762aa32f169/docs/screenshots/cards/human-03-boards.png) | ![Undead Repair the Bridge card](https://raw.githubusercontent.com/GKJ-Super-Fantasy-Kingdom/weekly-contracts/372f0aa4c64d00f72d3d1e3aebcae762aa32f169/docs/screenshots/cards/undead-03-boards.png) |
-| Stock the Granary | ![Human Stock the Granary card](https://raw.githubusercontent.com/GKJ-Super-Fantasy-Kingdom/weekly-contracts/372f0aa4c64d00f72d3d1e3aebcae762aa32f169/docs/screenshots/cards/human-04-grain.png) | ![Undead Stock the Granary card](https://raw.githubusercontent.com/GKJ-Super-Fantasy-Kingdom/weekly-contracts/372f0aa4c64d00f72d3d1e3aebcae762aa32f169/docs/screenshots/cards/undead-04-grain.png) |
-| Feed the Scouts | ![Human Feed the Scouts card](https://raw.githubusercontent.com/GKJ-Super-Fantasy-Kingdom/weekly-contracts/372f0aa4c64d00f72d3d1e3aebcae762aa32f169/docs/screenshots/cards/human-05-fish.png) | ![Undead Feed the Scouts card](https://raw.githubusercontent.com/GKJ-Super-Fantasy-Kingdom/weekly-contracts/372f0aa4c64d00f72d3d1e3aebcae762aa32f169/docs/screenshots/cards/undead-05-fish.png) |
-| Fill the Canteens | ![Human Fill the Canteens card](https://raw.githubusercontent.com/GKJ-Super-Fantasy-Kingdom/weekly-contracts/372f0aa4c64d00f72d3d1e3aebcae762aa32f169/docs/screenshots/cards/human-06-water.png) | ![Undead Fill the Canteens card](https://raw.githubusercontent.com/GKJ-Super-Fantasy-Kingdom/weekly-contracts/372f0aa4c64d00f72d3d1e3aebcae762aa32f169/docs/screenshots/cards/undead-06-water.png) |
-
 ## Compatibility
 
 - Tested on Super Fantasy Kingdom **0.8.070** with the [GKJ mod lineup](https://thunderstore.io/c/super-fantasy-kingdom/p/GKJ/).
@@ -49,10 +35,47 @@ The Human and Undead cards show each kingdom’s delivery material. Stock and de
 - Mods that introduce a separate resource store or enforce spending only in their own shops may need separate support.
 - These community mods can share the same profile. [Achievement Enabler](https://thunderstore.io/c/super-fantasy-kingdom/p/ownlyme/AchievementEnabler/), [Bakery Uses Wheat](https://thunderstore.io/c/super-fantasy-kingdom/p/ownlyme/BakeryUsesWheat/), [More Relics](https://thunderstore.io/c/super-fantasy-kingdom/p/ownlyme/MoreRelics/), [Right Click Skip](https://thunderstore.io/c/super-fantasy-kingdom/p/ownlyme/RightClickSkip/), and [Tavern Food Priorities](https://thunderstore.io/c/super-fantasy-kingdom/p/ownlyme/TavernFoodPriorities/).
 
-## Installation
+## Screenshots
 
-1. Select **Install with Mod Manager** on this page and choose your Super Fantasy Kingdom profile.
-2. Enable **WeeklyContracts** and its two listed dependencies, [BepInExPack 5.4.2305](https://thunderstore.io/c/super-fantasy-kingdom/p/BepInEx/BepInExPack/) and [HideManagerGameObject_Config 5.4.2304](https://thunderstore.io/c/super-fantasy-kingdom/p/BepInEx/HideManagerGameObject_Config/).
-3. Launch the game modded. At dawn, look for the contract board.
+![Human Weekly Contracts selection at 1× with illustrated cards, costs, and rewards.](docs/screenshots/current/human-contracts-1x.png)
 
-[Support GKJ Games on Ko-fi](https://ko-fi.com/gkj_games)
+**Human, 1× UI scale.** Compare the delivery cost, deadline, reward and available stock on each offer.
+
+![Undead Weekly Contracts selection at 1.5× with the Candy delivery offer.](docs/screenshots/current/undead-contracts-1p5x.png)
+
+**Undead, 1.5× UI scale.** Bread for the Watch uses Candy in an Undead kingdom.
+
+### Contract Cards
+
+The Human and Undead cards show each kingdom’s delivery material. Stock and deadlines reflect the run shown.
+
+| Contract | Human | Undead |
+| --- | --- | --- |
+| Bread for the Watch | ![Human Bread for the Watch card](docs/screenshots/cards/human-00-bread.png) | ![Undead Bread for the Watch card](docs/screenshots/cards/undead-00-bread.png) |
+| Firewood for Camp | ![Human Firewood for Camp card](docs/screenshots/cards/human-01-timber.png) | ![Undead Firewood for Camp card](docs/screenshots/cards/undead-01-timber.png) |
+| Mend the Wall | ![Human Mend the Wall card](docs/screenshots/cards/human-02-stone.png) | ![Undead Mend the Wall card](docs/screenshots/cards/undead-02-stone.png) |
+| Repair the Bridge | ![Human Repair the Bridge card](docs/screenshots/cards/human-03-boards.png) | ![Undead Repair the Bridge card](docs/screenshots/cards/undead-03-boards.png) |
+| Stock the Granary | ![Human Stock the Granary card](docs/screenshots/cards/human-04-grain.png) | ![Undead Stock the Granary card](docs/screenshots/cards/undead-04-grain.png) |
+| Feed the Scouts | ![Human Feed the Scouts card](docs/screenshots/cards/human-05-fish.png) | ![Undead Feed the Scouts card](docs/screenshots/cards/undead-05-fish.png) |
+| Fill the Canteens | ![Human Fill the Canteens card](docs/screenshots/cards/human-06-water.png) | ![Undead Fill the Canteens card](docs/screenshots/cards/undead-06-water.png) |
+
+## Development
+
+Set the build inputs in the [contributor guide](CONTRIBUTING.md#build-and-test) before running the build or package commands.
+
+Build the [mod project](WeeklyContracts.csproj) against the installed game and BepInEx profile. Set the MSBuild properties documented in the project when your install paths differ. See the [tests](tests) for available checks.
+
+~~~powershell
+dotnet build WeeklyContracts.csproj -c Release
+python package.py
+~~~
+
+The [Thunderstore player guide](thunderstore/README.md) supplies the packaged README.
+
+## Contributing
+
+See the [contributing guide](CONTRIBUTING.md) for workflow and issue reports.
+
+## License and Credits
+
+See the [repository license](LICENSE) for the mod code. Game assets retain their respective ownership.

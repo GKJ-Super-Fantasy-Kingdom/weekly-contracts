@@ -4,3 +4,9 @@ dist/
 .inspect/
 *.user
 .vs/
+
+# Local development and generated files
+/.local/
+/.tmp/
+/.qa/
+__pycache__/
