@@ -1,20 +1,21 @@
 # Current release
 
-Package `WeeklyContracts`. Source manifest version `0.1.4`.
+- Status — Local package verified.
+- Package — WeeklyContracts 0.1.5
+- Game — Super Fantasy Kingdom 0.8.071
+- ZIP filename — WeeklyContracts-0.1.5.zip
+- ZIP SHA-256 — c6298e66b2d7804a9a676b02d0aa52a39eaa186e2835ed51b63a8bc9875c09ca
+- DLL SHA-256 — a0a344669062ecebfb65b03b44b856c3901f62410f02f7571c50b280ddc4b654
+- Verified on — 2026-12-01
+- Evidence scope — Installed game checks, package verification and managed-code equivalence with the live-tested candidate.
 
 ## Build and package inputs
 
-- C# project and checks. [WeeklyContracts.csproj](../../WeeklyContracts.csproj) · [tests](../../tests)
-- Package manifest, icon, and recipe. [thunderstore/manifest.json](../../thunderstore/manifest.json) · [thunderstore/icon.png](../../thunderstore/icon.png) · [package.py](../../package.py)
-- Packaged README source. [README.md](../../README.md)
-- Approved screenshots. [docs/screenshots](../../docs/screenshots)
-- Working source license. [LICENSE](../../LICENSE)
-- Existing release and test receipts. [docs/release-verification/0.1.4.md](../../docs/release-verification/0.1.4.md) · [docs/store-listing-verification.md](../../docs/store-listing-verification.md)
+- [Build project](../../WeeklyContracts.csproj), [package recipe](../../package.py), [manifest](../../thunderstore/manifest.json), [player guide](../../thunderstore/README.md), and [icon](../../thunderstore/icon.png).
+- Source revision c0d40596809e646e3c42fd8f41a22cbcc5f67c6f. The package was built from an isolated clean revision against Steam build 27039786 and the BepInEx 5 loader.
 
-## Release record
+## Verification
 
-- Verified public version `0.1.4` in Super Fantasy Kingdom → Mods. [Thunderstore listing](https://thunderstore.io/c/super-fantasy-kingdom/p/GKJ/WeeklyContracts/)
-- Source tag `v0.1.4` at `b3cb9e42b0408118a7788799fe33cb27013275e5`. [GitHub tag](https://github.com/GKJ-Super-Fantasy-Kingdom/weekly-contracts/tree/v0.1.4)
-- Exact public ZIP SHA-256 `bf460d7091751ba4d9d34e73a91b17a38a2db96a5c0d49e7bdb900bf6111d675`.
-- Packaged DLL SHA-256 `64c99525ec393b7f3bc0371276ac654602f0450df7839633493404ae4424b07d`.
-- An isolated source rebuild matched the public DLL after normalizing build metadata. The ZIP hash identifies the distributed archive.
+- Checked manifest, plugin name and version, archive member inventory, icon, README and license bytes.
+- Compared the release DLL with the candidate. Managed signatures, method bodies, exception handlers, dependency references, and embedded resources matched after allowing for version metadata.
+- The prior-version DLL loaded in the combined Human and Undead gameplay and Continue checks.
