@@ -42,6 +42,8 @@ The Human and Undead cards show each kingdom’s delivery material. Stock and de
 
 ## Compatibility
 
+Runs on Super Fantasy Kingdom **0.8.071**.
+
 - Tested on Super Fantasy Kingdom **0.8.070** with the [GKJ mod lineup](https://thunderstore.io/c/super-fantasy-kingdom/p/GKJ/).
 - [Visitor Calendar](https://thunderstore.io/c/super-fantasy-kingdom/p/GKJ/VisitorCalendar/) 0.1.1 or later can show an accepted order on its deadline. The entry clears on delivery, and the reward can still be collected later.
 - Deliveries use your kingdom’s matching resources and keep worker reservations and the tavern’s separate meal stock intact. This works with the recipe changes in [Bakery Uses Wheat](https://thunderstore.io/c/super-fantasy-kingdom/p/ownlyme/BakeryUsesWheat/) and the meal priorities in [Tavern Food Priorities](https://thunderstore.io/c/super-fantasy-kingdom/p/ownlyme/TavernFoodPriorities/).

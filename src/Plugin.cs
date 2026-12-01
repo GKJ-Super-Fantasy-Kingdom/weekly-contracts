@@ -15,7 +15,7 @@ using UnityEngine.UI;
 
 namespace WeeklyContracts
 {
-    [BepInPlugin("sfk.weeklycontracts", "Weekly Contracts", "0.1.4")]
+    [BepInPlugin("sfk.weeklycontracts", "Weekly Contracts", "0.1.5")]
     [BepInDependency("ownly.morerelics", BepInDependency.DependencyFlags.SoftDependency)]
     public sealed class Plugin : BaseUnityPlugin
     {
@@ -32,6 +32,15 @@ namespace WeeklyContracts
 
         private void Awake()
         {
+            const string testedGameVersion = "0.8.071";
+            var runningGameVersion = UnityEngine.Application.version;
+            if (!System.Version.TryParse(runningGameVersion, out var gameVersion) ||
+                gameVersion > new System.Version(testedGameVersion))
+            {
+                Logger.LogWarning($"Super Fantasy Kingdom {runningGameVersion} is untested for this mod. " +
+                    $"Last tested on {testedGameVersion}. If you encounter an issue while playing with this mod, report it at https://github.com/GKJ-Super-Fantasy-Kingdom/weekly-contracts/issues");
+            }
+
             Instance = this;
             Chainloader.PluginInfos.TryGetValue("ownly.morerelics", out var source);
             RewardPolicy.Bind(source?.Instance?.GetType().Assembly, message => Logger.LogWarning(message));

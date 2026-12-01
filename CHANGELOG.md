@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.5 - 2026-12-01
+
+- Verify compatibility with Super Fantasy Kingdom 0.8.071.
+- Ask players to report an issue only if they encounter a problem while using the mod on an unverified build.
+- Resolve production build references from the installed game instead of generated test files.
+
 ## 0.1.4
 
 - Compare weekly offers side by side. Each card shows its resource artwork, delivery cost, deadline, reward and stock. Hover or move controller focus to outline a card.
